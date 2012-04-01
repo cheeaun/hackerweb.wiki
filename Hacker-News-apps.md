@@ -3,6 +3,7 @@ This page lists all unofficial Hacker News (reader) apps.
 ## Web
 
 - [http://hckrnews.com/]() by Wayne Larsen
+- [http://hacker-newspaper.gilesb.com/]() by Giles Bowkett
 - [http://project.mahemoff.com/hn/]() by Michael Mahemoff
 - [http://www.hnshowcase.com/]() by Shiwei Song and Moses Nakamura
 - [http://hnapp.com/]() by Nikita Gazarov
