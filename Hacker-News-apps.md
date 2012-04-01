@@ -42,7 +42,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - [http://michaelgrinich.com/hackernews/]() by Michael Grinich
 - [http://newsyc.me/]() by Grant Paul
 - [http://www.hnreaderapp.com/]() by Ryan Scherf and Steve Finkelstein
-- [http://blog.libinpan.com/hacker-news/] by Libin Pan
+- [http://blog.libinpan.com/hacker-news/]() by Libin Pan
 - [http://hackernewspaper.com/]() by Sam McDonald
 
 ## Android
