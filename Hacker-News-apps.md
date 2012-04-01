@@ -27,6 +27,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - [https://twitter.com/newsycombinator]()
 - [https://twitter.com/hackernewsbot]()
 - [https://twitter.com/newsyc20]()
+- [https://twitter.com/hnfirehose]()
 
 ## Browser Extensions
 
