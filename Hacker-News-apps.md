@@ -4,6 +4,7 @@ This page lists all unofficial Hacker News (reader) apps.
 
 - [http://hckrnews.com/]() by Wayne Larsen
 - [http://hnterest.com/]() by Bryan Goines
+- [http://hn.embed.ly/]() by Bob Corsaro
 - [http://hacker-newspaper.gilesb.com/]() by Giles Bowkett
 - [http://hackerstream.com/]() by Kartik Agaram
 - [http://project.mahemoff.com/hn/]() by Michael Mahemoff
@@ -30,6 +31,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - [https://twitter.com/hackernewsbot]()
 - [https://twitter.com/newsyc20]()
 - [https://twitter.com/hnfirehose]()
+- [https://twitter.com/hackerlinks]()
 
 ## Browser Extensions
 
