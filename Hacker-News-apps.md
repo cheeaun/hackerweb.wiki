@@ -24,6 +24,7 @@ This page lists all unofficial Hacker News (reader) apps.
 ## Email
 
 - [http://www.hackernewsletter.com/]() by Kale Davis
+- [http://hnsummaries.com/]() by David Yang
 
 ## Social Media
 
