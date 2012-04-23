@@ -2,66 +2,66 @@ This page lists all unofficial Hacker News (reader) apps.
 
 ## Web
 
-- [http://hckrnews.com/]() by Wayne Larsen
-- [http://hnterest.com/]() by Bryan Goines
-- [http://hn.embed.ly/]() by Bob Corsaro
-- [http://hacker-newspaper.gilesb.com/]() by Giles Bowkett
-- [http://hackerstream.com/]() by Kartik Agaram
-- [http://project.mahemoff.com/hn/]() by Michael Mahemoff
-- [http://www.hnshowcase.com/]() by Shiwei Song and Moses Nakamura
-- [http://hnapp.com/]() by Nikita Gazarov
-- [http://hackerslide.com/]() by Peter Cooper
-- [http://hackerbra.in/]() by Adrian
-- [http://www.daemonology.net/hn-daily/]() by Colin Percival
-- [http://donohoe.io/projects/hn/]() by Michael Donohoe
-- [http://www.hn2.co/]() by Zeaun Zarrieff
+- <http://hckrnews.com/> by Wayne Larsen
+- <http://hnterest.com/> by Bryan Goines
+- <http://hn.embed.ly/> by Bob Corsaro
+- <http://hacker-newspaper.gilesb.com/> by Giles Bowkett
+- <http://hackerstream.com/> by Kartik Agaram
+- <http://project.mahemoff.com/hn/> by Michael Mahemoff
+- <http://www.hnshowcase.com/> by Shiwei Song and Moses Nakamura
+- <http://hnapp.com/> by Nikita Gazarov
+- <http://hackerslide.com/> by Peter Cooper
+- <http://hackerbra.in/> by Adrian
+- <http://www.daemonology.net/hn-daily/> by Colin Percival
+- <http://donohoe.io/projects/hn/> by Michael Donohoe
+- <http://www.hn2.co/> by Zeaun Zarrieff
 
 ## Mobile Web
 
-- [http://ihackernews.com/]() by Ronnie Roller
-- [http://hn.gethifi.com/]() by Joel Sutherland and Kris Jordan
-- [http://www.icombinator.net/]() by Benny Wong
-- [http://smus.com/x/hackernews/]() by Boris Smus
+- <http://ihackernews.com/> by Ronnie Roller
+- <http://hn.gethifi.com/> by Joel Sutherland and Kris Jordan
+- <http://www.icombinator.net/> by Benny Wong
+- <http://smus.com/x/hackernews/> by Boris Smus
 
 ## Email
 
-- [http://www.hackernewsletter.com/]() by Kale Davis
-- [http://hnsummaries.com/]() by David Yang
+- <http://www.hackernewsletter.com/> by Kale Davis
+- <http://hnsummaries.com/> by David Yang
 
 ## Social Media
 
-- [https://twitter.com/newsycombinator]()
-- [https://twitter.com/hackernewsbot]()
-- [https://twitter.com/hnfirehose]()
-- [https://twitter.com/hackerlinks]()
-- [https://twitter.com/newsyc20]()
-- [https://twitter.com/newsyc50]()
-- [https://twitter.com/newsyc100]()
-- [https://twitter.com/newsyc150]()
+- <https://twitter.com/newsycombinator>
+- <https://twitter.com/hackernewsbot>
+- <https://twitter.com/hnfirehose>
+- <https://twitter.com/hackerlinks>
+- <https://twitter.com/newsyc20>
+- <https://twitter.com/newsyc50>
+- <https://twitter.com/newsyc100>
+- <https://twitter.com/newsyc150>
 
 ## Browser Extensions
 
-- [https://chrome.google.com/webstore/detail/geancnifhbkbjijfkcjjdnfemppmcjmk]() by Adam Albrecht
-- [https://chrome.google.com/webstore/detail/plldnnbdlbgbiknjebohmlggcbicghlj]() by Tim Dupree
-- [https://chrome.google.com/webstore/detail/chngbdmhgakoomomnnhfapkpbalpmhid]() by Yiannis Volos 
+- <https://chrome.google.com/webstore/detail/geancnifhbkbjijfkcjjdnfemppmcjmk> by Adam Albrecht
+- <https://chrome.google.com/webstore/detail/plldnnbdlbgbiknjebohmlggcbicghlj> by Tim Dupree
+- <https://chrome.google.com/webstore/detail/chngbdmhgakoomomnnhfapkpbalpmhid> by Yiannis Volos 
 
 ## iOS
 
-- [http://michaelgrinich.com/hackernews/]() by Michael Grinich
-- [http://newsyc.me/]() by Grant Paul
-- [http://www.hnreaderapp.com/]() by Ryan Scherf and Steve Finkelstein
-- [http://blog.libinpan.com/hacker-news/]() by Libin Pan
-- [http://hackernewspaper.com/]() by Sam McDonald
+- <http://michaelgrinich.com/hackernews/> by Michael Grinich
+- <http://newsyc.me/> by Grant Paul
+- <http://www.hnreaderapp.com/> by Ryan Scherf and Steve Finkelstein
+- <http://blog.libinpan.com/hacker-news/> by Libin Pan
+- <http://hackernewspaper.com/> by Sam McDonald
 
 ## Android
 
-- [http://gluegadget.com/hndroid/]() by Amir Mohammad Saied
-- [http://etc.jazzychad.net/hnandroid.html]() by Chad Etzel
+- <http://gluegadget.com/hndroid/> by Amir Mohammad Saied
+- <http://etc.jazzychad.net/hnandroid.html> by Chad Etzel
 
 ## Print
 
-- [http://hackermonthly.com/]() by Lim Cheng Soon
+- <http://hackermonthly.com/> by Lim Cheng Soon
 
 ## Audio
 
-- [http://www.hnpod.com/]() by Alex Muir
+- <http://www.hnpod.com/> by Alex Muir
