@@ -13,6 +13,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - [http://hackerslide.com/]() by Peter Cooper
 - [http://hackerbra.in/]() by Adrian
 - [http://www.daemonology.net/hn-daily/]() by Colin Percival
+- [http://www.hn2.co/]() by Zeaun Zarrieff
 
 ## Mobile Web
 
