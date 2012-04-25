@@ -14,6 +14,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - <http://hackerbra.in/> by Adrian
 - <http://www.daemonology.net/hn-daily/> by Colin Percival
 - <http://donohoe.io/projects/hn/> by Michael Donohoe
+- <http://hn.elijames.org/> by Eli James
 - <http://www.hn2.co/> by Zeaun Zarrieff
 
 ## Mobile Web
