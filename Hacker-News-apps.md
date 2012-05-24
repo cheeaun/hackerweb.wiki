@@ -16,6 +16,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - <http://donohoe.io/projects/hn/> by Michael Donohoe
 - <http://hn.elijames.org/> by Eli James
 - <http://www.hn2.co/> by Zeaun Zarrieff
+- <http://hn4d.com/> by EzGraphs
 
 ## Mobile Web
 
