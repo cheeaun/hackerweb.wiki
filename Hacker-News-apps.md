@@ -17,6 +17,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - <http://hn.elijames.org/> by Eli James
 - <http://www.hn2.co/> by Zeaun Zarrieff
 - <http://hn4d.com/> by EzGraphs
+- <http://hntop100.com/> by Rob McCullough
 
 ## Mobile Web
 
