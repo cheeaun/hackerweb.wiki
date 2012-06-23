@@ -61,6 +61,10 @@ This page lists all unofficial Hacker News (reader) apps.
 - <http://gluegadget.com/hndroid/> by Amir Mohammad Saied
 - <http://etc.jazzychad.net/hnandroid.html> by Chad Etzel
 
+## Windows Phone
+
+- <http://www.windowsphone.com/en-US/apps/a5275a3f-6611-48f6-bd62-7382eda4c028> by Miguel Rochefort
+
 ## Print
 
 - <http://hackermonthly.com/> by Lim Cheng Soon
