@@ -25,6 +25,7 @@ This page lists all unofficial Hacker News (reader) apps.
 - <http://hn.gethifi.com/> by Joel Sutherland and Kris Jordan
 - <http://www.icombinator.net/> by Benny Wong
 - <http://smus.com/x/hackernews/> by Boris Smus
+- <http://hn.arcticmill.com/> by Arcticmill
 
 ## Email
 
