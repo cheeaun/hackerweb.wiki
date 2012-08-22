@@ -1,4 +1,4 @@
-This page lists all unofficial Hacker News (reader) apps.
+This page lists all unofficial apps/tools to consume Hacker News.
 
 ## Web
 
@@ -27,6 +27,10 @@ This page lists all unofficial Hacker News (reader) apps.
 - <http://www.icombinator.net/> by Benny Wong
 - <http://smus.com/x/hackernews/> by Boris Smus
 - <http://hn.arcticmill.com/> by Arcticmill
+
+## RSS/Atom Feeds
+
+- <http://ashleyw.co.uk/project/hacker-news-feeds> by Ashley Williams
 
 ## Email
 
