@@ -61,6 +61,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://www.hnreaderapp.com/> by Ryan Scherf and Steve Finkelstein
 - <http://blog.libinpan.com/hacker-news/> by Libin Pan
 - <http://hackernewspaper.com/> by Sam McDonald
+- <http://www.hckrne.ws/> HckrNe.ws by Bruce Cheek
 
 ## Android
 
