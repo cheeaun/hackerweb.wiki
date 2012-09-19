@@ -19,6 +19,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://hn4d.com/> by EzGraphs
 - <http://hntop100.com/> by Rob McCullough
 - <http://hntimeline.com/> by Iván Castellanos
+- <http://theajaxpost.appspot.com/theajaxpost> by Michael Kariv
 
 ## Mobile Web
 
