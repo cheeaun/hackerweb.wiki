@@ -63,6 +63,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://blog.libinpan.com/hacker-news/> by Libin Pan
 - <http://hackernewspaper.com/> by Sam McDonald
 - <http://www.hckrne.ws/> HckrNe.ws by Bruce Cheek
+- <http://itunes.apple.com/us/app/simple-hacker-news-simple/id563736471?mt=8> Simple Hacker News by Ashish Gandhi
 
 ## Android
 
