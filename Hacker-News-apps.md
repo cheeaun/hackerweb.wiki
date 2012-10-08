@@ -20,6 +20,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://hntop100.com/> by Rob McCullough
 - <http://hntimeline.com/> by Iván Castellanos
 - <http://theajaxpost.appspot.com/theajaxpost> by Michael Kariv
+- <http://donohoe.io/projects/hn/> by Michael Donohoe
 
 ## Mobile Web
 
