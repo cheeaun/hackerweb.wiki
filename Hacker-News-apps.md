@@ -33,6 +33,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 ## RSS/Atom Feeds
 
 - <http://ashleyw.co.uk/project/hacker-news-feeds> by Ashley Williams
+- <http://feedhint.com/> by Raphael Pereira
 
 ## Email
 
