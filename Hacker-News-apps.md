@@ -78,6 +78,10 @@ This page lists all unofficial apps/tools to consume Hacker News.
 
 - <http://www.windowsphone.com/en-US/apps/a5275a3f-6611-48f6-bd62-7382eda4c028> by Miguel Rochefort
 
+## Kindle
+
+- <http://toniobox.dreamhosters.com/hnkindle/> by Antonio Sibal
+
 ## Print
 
 - <http://hackermonthly.com/> by Lim Cheng Soon
