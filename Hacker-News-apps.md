@@ -22,6 +22,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://theajaxpost.appspot.com/theajaxpost> by Michael Kariv
 - <http://donohoe.io/projects/hn/> by Michael Donohoe
 - <http://www.hneasy.com/>
+- <http://rewindhn.com/> by Dominik Dabrowski
 
 ## Mobile Web
 
