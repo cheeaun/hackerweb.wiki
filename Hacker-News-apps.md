@@ -23,6 +23,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://donohoe.io/projects/hn/> by Michael Donohoe
 - <http://www.hneasy.com/>
 - <http://rewindhn.com/> by Dominik Dabrowski
+- <http://hnrankings.info/> by Marc Neuwirth
 
 ## Mobile Web
 
