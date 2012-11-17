@@ -24,6 +24,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://www.hneasy.com/>
 - <http://rewindhn.com/> by Dominik Dabrowski
 - <http://hnrankings.info/> by Marc Neuwirth
+- <http://showinghn.com/> by Ben Wasser
 
 ## Mobile Web
 
@@ -54,6 +55,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <https://twitter.com/newsyc50>
 - <https://twitter.com/newsyc100>
 - <https://twitter.com/newsyc150>
+- <https://twitter.com/JustShowHN>
 
 ## Browser Extensions
 
