@@ -25,6 +25,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://rewindhn.com/> by Dominik Dabrowski
 - <http://hnrankings.info/> by Marc Neuwirth
 - <http://showinghn.com/> by Ben Wasser
+- <http://hnbests.com/> by Sasan Rose
 
 ## Mobile Web
 
