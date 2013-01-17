@@ -82,6 +82,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://gluegadget.com/hndroid/> by Amir Mohammad Saied
 - <http://etc.jazzychad.net/hnandroid.html> by Chad Etzel
 - <https://github.com/manmal/hn-android/> by Manuel Maly
+- <https://play.google.com/store/apps/details?id=com.evans.hackernews> by Mike Evans
 
 ## Windows Phone
 
