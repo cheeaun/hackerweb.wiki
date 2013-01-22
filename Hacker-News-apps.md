@@ -100,3 +100,4 @@ This page lists all unofficial apps/tools to consume Hacker News.
 ## Audio
 
 - <http://www.hnpod.com/> by Alex Muir
+- <http://soundgecko.com/station/hacker-news> by Long Zheng
