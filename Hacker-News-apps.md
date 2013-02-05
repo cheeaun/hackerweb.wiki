@@ -66,6 +66,10 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <https://chrome.google.com/webstore/detail/chngbdmhgakoomomnnhfapkpbalpmhid> by Yiannis Volos 
 - <https://chrome.google.com/webstore/detail/what-hn-says/claakfcablnjpapfkgfljfoaphbicdnf> What HN says by Flávio Juvenal
 
+## Mac OS
+
+- <http://www.hackyapp.com/> by Elias Klughammer
+
 ## iOS
 
 - <http://michaelgrinich.com/hackernews/> by Michael Grinich
