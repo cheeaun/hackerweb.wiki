@@ -69,6 +69,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 ## Mac OS
 
 - <http://www.hackyapp.com/> by Elias Klughammer
+- <http://whimsyapps.com/hn/> by James Dumay
 
 ## iOS
 
