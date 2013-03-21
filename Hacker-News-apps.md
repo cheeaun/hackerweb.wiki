@@ -28,6 +28,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://hnbests.com/> by Sasan Rose
 - <http://showhen.me/> by larvaetron
 - <http://yahnr.com/> by Dan Goldin
+- <http://hn.cxhristian.com/> by cXhristian
 
 ## Mobile Web
 
