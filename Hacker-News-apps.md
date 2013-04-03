@@ -30,6 +30,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://yahnr.com/> by Dan Goldin
 - <http://hn.cxhristian.com/> by cXhristian
 - <http://www.hnstore.co/> by Raimonds Plavenieks
+- <http://hn-books.com/> by Daniel Markham
 
 ## Mobile Web
 
