@@ -87,6 +87,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <https://itunes.apple.com/sg/app/hackerful-ycombinators-hacker/id578256868?mt=8> Hackerful by Alberto Garcia Hierro
 - <http://subvertapps.com/HN/> by Ben Gordon
 - <http://weiranzhang.com/hackers> by Weiran Zhang
+- <http://42mini.co/minihack> by Cai GuangShao
 
 ## Android
 
