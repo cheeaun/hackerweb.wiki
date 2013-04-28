@@ -89,6 +89,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://subvertapps.com/HN/> by Ben Gordon
 - <http://weiranzhang.com/hackers> by Weiran Zhang
 - <http://42mini.co/minihack> by Cai GuangShao
+- <http://shadowdevelopments.co.uk/HN/> by Daniel Tomlinson
 
 ## Android
 
