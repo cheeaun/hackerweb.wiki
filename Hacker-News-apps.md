@@ -40,6 +40,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://smus.com/x/hackernews/> by Boris Smus
 - <http://hn.arcticmill.com/> by Arcticmill
 - <http://www.premii.com/hn/> by Dharmesh Patel
+- <http://hn.linssen.me/> by Wil Linssen
 
 ## RSS/Atom Feeds
 
