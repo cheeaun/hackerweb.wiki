@@ -31,6 +31,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://hn.cxhristian.com/> by cXhristian
 - <http://www.hnstore.co/> by Raimonds Plavenieks
 - <http://hn-books.com/> by Daniel Markham
+- <http://hntoplinks.com/> by Engin Guller
 
 ## Mobile Web
 
