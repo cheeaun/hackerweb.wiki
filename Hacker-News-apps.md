@@ -104,6 +104,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://github.com/manmal/hn-android/> by Manuel Maly
 - <https://play.google.com/store/apps/details?id=com.evans.hackernews> by Mike Evans
 - <https://github.com/bishopmatthew/hackernews> by Matthew Bishop
+- <https://play.google.com/store/apps/details?id=vladocar.hn> by Vladimir Carrer
 
 ## Windows Phone
 
