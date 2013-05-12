@@ -4,7 +4,7 @@ This page lists all unofficial apps/tools to consume Hacker News.
 
 - <http://hckrnews.com/> by Wayne Larsen
 - <http://hnterest.com/> by Bryan Goines
-- <http://hn.embed.ly/> by Bob Corsaro - broken due to rate limiting
+- <http://hn.embed.ly/> by Bob Corsaro - broken due to rate limiting (https://github.com/embedly/kalimba)
 - <http://hacker-newspaper.gilesb.com/> by Giles Bowkett
 - <http://hackerstream.com/> by Kartik Agaram
 - <http://project.mahemoff.com/hn/> by Michael Mahemoff
