@@ -36,6 +36,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hnhiring.com/> by Jordi Noguera
 - <http://hnhiring.me/> by Micah Wylde
 - <http://hackernewsers.com/> by Charles Pick
+- <http://svay.com/projects/FullHackerNews/> by Maurice Svay
 
 ## Mobile Web
 
