@@ -77,6 +77,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://chrome.google.com/webstore/detail/what-hn-says/claakfcablnjpapfkgfljfoaphbicdnf> What HN says by Flávio Juvenal
 - <https://chrome.google.com/webstore/detail/hacker-news-hotkeys/nkeegljkkibjiiaehmjfncdbkbbgdojb> by David Trejo
 - <https://github.com/janhancic/hnHiringFilter> <https://github.com/janhancic/hn-favourite-users> <https://github.com/janhancic/hn-unread-comments> by Jan Hančič
+- <https://chrome.google.com/webstore/detail/georgify/ofjfdfaleomlfanfehgblppafkijjhmi> by Tuhin Kumar
 
 ## Mac OS
 
