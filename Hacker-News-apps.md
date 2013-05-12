@@ -33,6 +33,8 @@ This page lists all unofficial apps/tools to consume Hacker News.
 - <http://hn-books.com/> by Daniel Markham
 - <http://hntoplinks.com/> by Engin Guller
 - <http://www.cahella.com/> by Yodi aditya
+- <http://hnhiring.com/> by Jordi Noguera
+- <http://hnhiring.me/> by Micah Wylde
 
 ## Mobile Web
 
