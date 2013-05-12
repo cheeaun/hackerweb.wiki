@@ -35,6 +35,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.cahella.com/> by Yodi aditya
 - <http://hnhiring.com/> by Jordi Noguera
 - <http://hnhiring.me/> by Micah Wylde
+- <http://hackernewsers.com/> by Charles Pick
 
 ## Mobile Web
 
