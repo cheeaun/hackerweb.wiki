@@ -1,4 +1,4 @@
-This page lists all unofficial apps/tools to consume Hacker News.
+This page lists all unofficial apps/tools to consume Hacker News. Contributions are welcomed!
 
 ## Web
 
