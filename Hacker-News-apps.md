@@ -101,6 +101,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 ## Android
 
+- <https://play.google.com/store/apps/details?id=com.rickylaishram.hackernews&hl=en> by Ricky Laishram
 - <http://gluegadget.com/hndroid/> by Amir Mohammad Saied
 - <http://etc.jazzychad.net/hnandroid.html> by Chad Etzel
 - <https://github.com/manmal/hn-android/> by Manuel Maly
