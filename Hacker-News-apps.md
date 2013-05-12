@@ -131,3 +131,6 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 - <https://github.com/Dimillian/Sublime-Hacker-News-Reader> by Thomas Ricouard
 - <https://github.com/timdavies/HackerNews-SublimeTextPlugin> by Tim Davies
+
+## Command Line
+- <https://github.com/headcanon/node-hn> by Nick Donohue
