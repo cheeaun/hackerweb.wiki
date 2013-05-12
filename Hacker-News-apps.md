@@ -58,6 +58,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.hackernewsletter.com/> by Kale Davis
 - <http://hnsummaries.com/> by David Yang
 - <http://www.showhndaily.com/> by Erica Reed
+- <http://www.hnmention.com/> by Teng Siong Ong
 
 ## Social Media
 
