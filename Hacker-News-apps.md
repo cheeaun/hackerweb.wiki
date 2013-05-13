@@ -104,6 +104,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://weiranzhang.com/hackers> by Weiran Zhang
 - <http://42mini.co/minihack> by Cai GuangShao
 - <http://shadowdevelopments.co.uk/HN/> by Daniel Tomlinson
+- <http://hodgesmr.github.io/CoderNews/> by Matt Hodges
 
 ## Android
 
