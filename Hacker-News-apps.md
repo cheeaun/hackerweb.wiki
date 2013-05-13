@@ -47,6 +47,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hn.arcticmill.com/> by Arcticmill
 - <http://www.premii.com/hn/> by Dharmesh Patel
 - <http://hn.linssen.me/> by Wil Linssen
+- <http://hn.dinopost.com/>
 
 ## RSS/Atom Feeds
 
