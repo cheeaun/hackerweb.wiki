@@ -88,11 +88,13 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 ## Mac OS
 
+- <http://www.guidefreitas.com/hacker-news-menu-tab-app> by Guilherme Juraszek
 - <http://www.hackyapp.com/> by Elias Klughammer
 - <http://whimsyapps.com/hn/> by James Dumay
 
 ## iOS
 
+- <https://github.com/guidefreitas/iHNews> by Guilherme Juraszek
 - <http://michaelgrinich.com/hackernews/> by Michael Grinich
 - <http://newsyc.me/> by Grant Paul
 - <http://www.hnreaderapp.com/> by Ryan Scherf and Steve Finkelstein
