@@ -108,6 +108,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://42mini.co/minihack> by Cai GuangShao
 - <http://shadowdevelopments.co.uk/HN/> by Daniel Tomlinson
 - <http://hodgesmr.github.io/CoderNews/> by Matt Hodges
+- <https://itunes.apple.com/us/app/hacker-news-top-stories/id427692437?mt=8> Hack News Top Stories by Andrew Jones
 
 ## Android
 
@@ -118,6 +119,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://play.google.com/store/apps/details?id=com.evans.hackernews> by Mike Evans
 - <https://github.com/bishopmatthew/hackernews> by Matthew Bishop
 - <https://play.google.com/store/apps/details?id=vladocar.hn> by Vladimir Carrer
+- <https://play.google.com/store/apps/details?id=com.sojustudios.hackernews> Hacker News Top Stories by Andrew Jones
 
 ## Windows Phone
 
