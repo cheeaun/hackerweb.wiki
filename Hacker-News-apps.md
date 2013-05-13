@@ -84,6 +84,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://chrome.google.com/webstore/detail/hacker-news-hotkeys/nkeegljkkibjiiaehmjfncdbkbbgdojb> by David Trejo
 - <https://github.com/janhancic/hnHiringFilter> <https://github.com/janhancic/hn-favourite-users> <https://github.com/janhancic/hn-unread-comments> by Jan Hančič
 - <https://chrome.google.com/webstore/detail/georgify/ofjfdfaleomlfanfehgblppafkijjhmi> by Tuhin Kumar
+- <https://chrome.google.com/webstore/detail/hackemup/abjhkncpebiaepcpeopknaghepekbnpm?hl=en> HackemUp by Oliver Beattie
 
 ## Mac OS
 
