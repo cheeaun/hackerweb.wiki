@@ -3,10 +3,8 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 ## Web
 
 - <http://hckrnews.com/> by Wayne Larsen
-- <http://hnterest.com/> by Bryan Goines
 - <http://hn.embed.ly/> by Bob Corsaro - broken due to rate limiting (https://github.com/embedly/kalimba)
 - <http://hacker-newspaper.gilesb.com/> by Giles Bowkett
-- <http://hackerstream.com/> by Kartik Agaram
 - <http://project.mahemoff.com/hn/> by Michael Mahemoff
 - <http://www.hnshowcase.com/> by Shiwei Song and Moses Nakamura
 - <http://hnapp.com/> by Nikita Gazarov
@@ -16,16 +14,12 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://donohoe.io/projects/hn/> by Michael Donohoe
 - <http://hn.elijames.org/> by Eli James
 - <http://www.hn2.co/> by Zeaun Zarrieff
-- <http://hn4d.com/> by EzGraphs
 - <http://hntop100.com/> by Rob McCullough
 - <http://hntimeline.com/> by Iván Castellanos
 - <http://theajaxpost.appspot.com/theajaxpost> by Michael Kariv
-- <http://donohoe.io/projects/hn/> by Michael Donohoe
-- <http://www.hneasy.com/>
 - <http://rewindhn.com/> by Dominik Dabrowski
 - <http://hnrankings.info/> by Marc Neuwirth
 - <http://showinghn.com/> by Ben Wasser
-- <http://hnbests.com/> by Sasan Rose
 - <http://showhen.me/> by larvaetron
 - <http://yahnr.com/> by Dan Goldin
 - <http://hn.cxhristian.com/> by cXhristian
@@ -37,6 +31,12 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hnhiring.me/> by Micah Wylde
 - <http://hackernewsers.com/> by Charles Pick
 - <http://svay.com/projects/FullHackerNews/> by Maurice Svay
+- ~~<http://hnterest.com/> by Bryan Goines~~ down?
+- ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
+- ~~<http://donohoe.io/projects/hn/> by Michael Donohoe~~ broken?
+- ~~<http://hn4d.com/> by EzGraphs~~
+- ~~<http://www.hneasy.com/>~~~
+- ~~<http://hnbests.com/> by Sasan Rose~~
 
 ## Mobile Web
 
