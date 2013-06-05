@@ -135,6 +135,10 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 - <http://hackermonthly.com/> by Lim Cheng Soon
 
+## Video
+
+- <http://hackernation.tv/>
+
 ## Audio
 
 - <http://www.hnpod.com/> by Alex Muir
