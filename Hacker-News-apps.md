@@ -77,6 +77,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://twitter.com/newsyc200>
 - <https://twitter.com/newsyc250>
 - <https://twitter.com/JustShowHN>
+- <https://twitter.com/HackerNewsYCBot>
 - ^hackernewsrss.campr.me (a [Tent](https://tent.io) account, no linkable web representation)
 
 ## Browser Extensions
