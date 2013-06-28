@@ -31,7 +31,6 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hnhiring.me/> by Micah Wylde
 - <http://hackernewsers.com/> by Charles Pick
 - <http://hackerfollow.com/> by Eric Kerr and Ben Gilbert (only works sometimes)
-- <http://svay.com/projects/FullHackerNews/> by Maurice Svay
 - <http://nizhu.github.io/hn-job/> by nizhu
 - <http://www.fullhn.com/> by Maurice Svay
 - ~~<http://hnterest.com/> by Bryan Goines~~ down?
