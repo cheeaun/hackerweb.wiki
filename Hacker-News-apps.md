@@ -33,6 +33,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hackerfollow.com/> by Eric Kerr and Ben Gilbert (only works sometimes)
 - <http://nizhu.github.io/hn-job/> by nizhu
 - <http://www.fullhn.com/> by Maurice Svay
+- <https://hnjobs.org/> by monological
 - ~~<http://hnterest.com/> by Bryan Goines~~ down?
 - ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
 - ~~<http://donohoe.io/projects/hn/> by Michael Donohoe~~ broken?
