@@ -131,6 +131,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 ## Windows Phone
 
 - <http://www.windowsphone.com/en-US/apps/a5275a3f-6611-48f6-bd62-7382eda4c028> by Miguel Rochefort
+- <http://www.windowsphone.com/en-us/store/app/hacker-news/57a88f24-7dce-47cb-b322-33a1a4178533> by Matt McCormick
 
 ## Kindle
 
