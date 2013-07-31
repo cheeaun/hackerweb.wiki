@@ -64,6 +64,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.showhndaily.com/> by Erica Reed
 - <http://www.hnmention.com/> by Teng Siong Ong
 - <http://hnnotify.com/> by The Buzz Media
+- <http://hndigest.wordpress.com/> by Julian Corlet
 
 ## Social Media
 
