@@ -151,7 +151,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.hnpod.com/> by Alex Muir
 - <http://soundgecko.com/station/hacker-news> by Long Zheng
 
-## Sublime Text 2 plugins
+## Sublime Text plugins
 
 - <https://github.com/Dimillian/Sublime-Hacker-News-Reader> by Thomas Ricouard
 - <https://github.com/timdavies/HackerNews-SublimeTextPlugin> by Tim Davies
