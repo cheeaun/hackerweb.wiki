@@ -29,7 +29,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.cahella.com/> by Yodi aditya
 - <http://hnhiring.com/> by Jordi Noguera
 - <http://hnhiring.me/> by Micah Wylde
-- <http://hackernewsers.com/> by Charles Pick
+- ~~<http://hackernewsers.com/> by Charles Pick~~ 502
 - <http://hackerfollow.com/> by Eric Kerr and Ben Gilbert (only works sometimes)
 - <http://nizhu.github.io/hn-job/> by nizhu
 - <http://www.fullhn.com/> by Maurice Svay
