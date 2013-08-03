@@ -43,6 +43,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 ## Mobile Web
 
+- <http://hn.meteor.com/> by Zach Denton
 - <http://ihackernews.com/> by Ronnie Roller
 - <http://hn.gethifi.com/> by Joel Sutherland and Kris Jordan
 - <http://www.icombinator.net/> by Benny Wong
