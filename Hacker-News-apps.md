@@ -129,6 +129,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://github.com/bishopmatthew/hackernews> by Matthew Bishop
 - <https://play.google.com/store/apps/details?id=vladocar.hn> by Vladimir Carrer
 - <https://play.google.com/store/apps/details?id=com.sojustudios.hackernews> Hacker News Top Stories by Andrew Jones
+- <https://play.google.com/store/apps/details?id=me.oguzb.hnreader> by Oğuz Bilgener
 
 ## Windows Phone
 
