@@ -93,7 +93,8 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://github.com/janhancic/hnHiringFilter> <https://github.com/janhancic/hn-favourite-users> <https://github.com/janhancic/hn-unread-comments> by Jan Hančič
 - <https://chrome.google.com/webstore/detail/georgify/ofjfdfaleomlfanfehgblppafkijjhmi> by Tuhin Kumar
 - <https://chrome.google.com/webstore/detail/hackemup/abjhkncpebiaepcpeopknaghepekbnpm?hl=en> HackemUp by Oliver Beattie
-- <https://play.google.com/store/apps/details?id=com.premii.hn> - Hacker News (YC) by Dharmesh Patel
+- <https://chrome.google.com/webstore/detail/hacker-news/gdljjmpecaafiaedefdogicdipcnmace?utm_source=chrome-ntp-icon> by Dharmesh Patel
+
 ## Mac OS
 
 - <http://www.guidefreitas.com/hacker-news-menu-tab-app> by Guilherme Juraszek
@@ -130,6 +131,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://play.google.com/store/apps/details?id=vladocar.hn> by Vladimir Carrer
 - <https://play.google.com/store/apps/details?id=com.sojustudios.hackernews> Hacker News Top Stories by Andrew Jones
 - <https://play.google.com/store/apps/details?id=me.oguzb.hnreader> by Oğuz Bilgener
+- <https://play.google.com/store/apps/details?id=com.premii.hn> - Hacker News (YC) by Dharmesh Patel
 
 ## Windows Phone
 
