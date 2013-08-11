@@ -49,7 +49,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.icombinator.net/> by Benny Wong
 - <http://smus.com/x/hackernews/> by Boris Smus
 - <http://hn.arcticmill.com/> by Arcticmill
-- <http://www.premii.com/hn/> by Dharmesh Patel
+- <http://hn.premii.com/> by Dharmesh Patel
 - <http://hn.linssen.me/> by Wil Linssen
 - <http://hn.dinopost.com/>
 
@@ -93,7 +93,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://github.com/janhancic/hnHiringFilter> <https://github.com/janhancic/hn-favourite-users> <https://github.com/janhancic/hn-unread-comments> by Jan Hančič
 - <https://chrome.google.com/webstore/detail/georgify/ofjfdfaleomlfanfehgblppafkijjhmi> by Tuhin Kumar
 - <https://chrome.google.com/webstore/detail/hackemup/abjhkncpebiaepcpeopknaghepekbnpm?hl=en> HackemUp by Oliver Beattie
-
+- <https://play.google.com/store/apps/details?id=com.premii.hn> - Hacker News (YC) by Dharmesh Patel
 ## Mac OS
 
 - <http://www.guidefreitas.com/hacker-news-menu-tab-app> by Guilherme Juraszek
