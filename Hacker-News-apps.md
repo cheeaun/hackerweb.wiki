@@ -47,8 +47,8 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://ihackernews.com/> by Ronnie Roller
 - <http://hn.gethifi.com/> by Joel Sutherland and Kris Jordan
 - <http://www.icombinator.net/> by Benny Wong
-- <http://smus.com/x/hackernews/> by Boris Smus
-- <http://hn.arcticmill.com/> by Arcticmill
+- ~~<http://smus.com/x/hackernews/> by Boris Smus~~ 403 Forbidden
+- ~~<http://hn.arcticmill.com/> by Arcticmill~~ Application Error
 - <http://hn.premii.com/> by Dharmesh Patel
 - <http://hn.linssen.me/> by Wil Linssen
 - <http://hn.dinopost.com/>
