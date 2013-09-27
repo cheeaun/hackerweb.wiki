@@ -1,0 +1,4 @@
+- Go to <http://cheeaun.github.io/hackerweb/options.html>
+- Select/choose options
+- Everything is automatically saved
+- Go back to [HackerWeb](http://cheeaun.github.io/hackerweb/) and reload.
