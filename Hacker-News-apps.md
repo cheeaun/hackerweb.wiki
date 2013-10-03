@@ -125,6 +125,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://itunes.apple.com/us/app/hacker-news-top-stories/id427692437?mt=8> Hack News Top Stories by Andrew Jones
 - <https://itunes.apple.com/app/hacker-news-padreader/id428331410?mt=8> by Ben Shive
 - <https://itunes.apple.com/us/app/pivit/id705715915?mt=8> by Alaric Cole
+- <http://brushedtype.co/> by Mert Dumenci
 
 ## Android
 
