@@ -182,3 +182,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 ## Alfred workflows
 
 - <https://github.com/loris/alfred-hackernews-workflow> by Loris Guignard
+
+## SMS
+
+- <http://hnalerts.com/> by Rob Fitzpatrick
