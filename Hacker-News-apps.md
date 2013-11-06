@@ -7,7 +7,6 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hacker-newspaper.gilesb.com/> by Giles Bowkett
 - <http://project.mahemoff.com/hn/> by Michael Mahemoff
 - <http://www.hnshowcase.com/> by Shiwei Song and Moses Nakamura
-- <http://hnapp.com/> by Nikita Gazarov
 - <http://hackerslide.com/> by Peter Cooper
 - <http://hackerbra.in/> by Adrian Wajsbrem
 - <http://www.daemonology.net/hn-daily/> by Colin Percival
@@ -60,6 +59,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 ## RSS/Atom Feeds
 
+- <http://hnapp.com/> by Nikita Gazarov
 - <http://ashleyw.co.uk/project/hacker-news-feeds> by Ashley Williams
 - <http://feedhint.com/> by Raphael Pereira
 
