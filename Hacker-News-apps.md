@@ -192,3 +192,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 ## SMS
 
 - <http://hnalerts.com/> by Rob Fitzpatrick
+
+## Smart watch
+
+- <https://github.com/luisivan/pebble-hn> by Luis Iván Cuende
