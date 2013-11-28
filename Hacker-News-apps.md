@@ -108,6 +108,10 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.hackyapp.com/> by Elias Klughammer
 - <http://whimsyapps.com/hn/> by James Dumay
 
+## Linux
+
+- <http://captnemo.in/hackertray> by Abhay Rana
+
 ## iOS
 
 - <https://github.com/guidefreitas/iHNews> by Guilherme Juraszek
