@@ -107,6 +107,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.guidefreitas.com/hacker-news-menu-tab-app> by Guilherme Juraszek
 - <http://www.hackyapp.com/> by Elias Klughammer
 - <http://whimsyapps.com/hn/> by James Dumay
+- <http://hackerbarapp.com/> by Mark Rickert
 
 ## Linux
 
