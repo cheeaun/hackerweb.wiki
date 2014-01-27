@@ -38,6 +38,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://www.hnwatcher.com/>
 - <http://hnflood.com/>
 - <http://hn-filter.appspot.com/>
+- <http://apps.defsym.me/hntrendz> by rationalrevolt
 - <http://hn-polls.herokuapp.com/>
 - ~~<http://hnterest.com/> by Bryan Goines~~ down?
 - ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
