@@ -30,11 +30,11 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hnhiring.me/> by Micah Wylde
 - ~~<http://hackernewsers.com/> by Charles Pick~~ 502
 - <http://hackerfollow.com/> by Eric Kerr and Ben Gilbert (only works sometimes)
-- <http://nizhu.github.io/hn-job/> by nizhu
+- <http://nizhu.github.io/hn-jobs/> by nizhu
 - <http://www.fullhn.com/> by Maurice Svay
-- <https://hnjobs.org/> by monological
+- ~~<https://hnjobs.org/> by monological~~
 - <http://curatedhnhiring.com/> by Michael Chen
-- <http://lab.varun.io/hn_all_time_top_links/> by Varun
+- ~~<http://lab.varun.io/hn_all_time_top_links/> by Varun~~
 - <https://www.hnwatcher.com/>
 - <http://hnflood.com/>
 - <http://hn-filter.appspot.com/>
