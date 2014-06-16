@@ -66,6 +66,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hnapp.com/> by Nikita Gazarov
 - <http://ashleyw.co.uk/project/hacker-news-feeds> by Ashley Williams
 - <http://feedhint.com/> by Raphael Pereira
+- <https://edavis.github.io/hnrss/> by Eric Davis
 
 ## Email
 
