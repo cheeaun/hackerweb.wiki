@@ -9,7 +9,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.hnshowcase.com/> by Shiwei Song and Moses Nakamura
 - <http://hackerslide.com/> by Peter Cooper
 - <http://hackerbra.in/> by Adrian Wajsbrem
-- <http://www.daemonology.net/hn-daily/> by Colin Percival
+- <http://www.daemonology.net/hn-daily/> & http://www.daemonology.net/hn-weekly-show/ by Colin Percival
 - <http://donohoe.io/projects/hn/> by Michael Donohoe
 - <http://hn.elijames.org/> by Eli James
 - <http://www.hn2.co/> by Zeaun Zarrieff
