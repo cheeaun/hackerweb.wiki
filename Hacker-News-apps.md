@@ -59,6 +59,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hn.premii.com/> by Dharmesh Patel
 - <http://hn.linssen.me/> by Wil Linssen
 - <http://hn.dinopost.com/>
+- <http://hnmobile.herokuapp.com/> by mheguevara
 - <http://hackerwebapp.com/> by Lim Chee Aun
 
 ## RSS/Atom Feeds
