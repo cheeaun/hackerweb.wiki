@@ -80,6 +80,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.hndigest.com/>
 - <http://hs.clojurecup.com/> by Oskar Thorén
 - <http://hackerdesignernews.com/> by José Padilla
+- <http://www.hackersdaily.com/> by Mike Singer
 
 ## Social Media
 
