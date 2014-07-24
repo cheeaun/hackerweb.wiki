@@ -41,6 +41,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://apps.defsym.me/hntrendz> by rationalrevolt
 - <http://hn-polls.herokuapp.com/>
 - <http://newshack.io/> by Xcoo, Inc.
+- <http://www.hind-cite.com/>
 - ~~<http://hnterest.com/> by Bryan Goines~~ down?
 - ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
 - ~~<http://donohoe.io/projects/hn/> by Michael Donohoe~~ broken?
