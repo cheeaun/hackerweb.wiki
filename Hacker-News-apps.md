@@ -203,6 +203,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://github.com/gedex/gohn> by Akeda Bagus
 - <https://github.com/pkrumins/hacker-top> by Peteris Krumins
 - <http://andrewvos.com/2013/08/02/hacker-news-in-the-terminal/> by Andrew Vos
+- <https://github.com/andrewstuart/hn> by Andrew Stuart
 
 ## Alfred workflows
 
