@@ -161,6 +161,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://play.google.com/store/apps/details?id=me.oguzb.hnreader> by Oğuz Bilgener
 - <https://play.google.com/store/apps/details?id=com.premii.hn> - Hacker News (YC) by Dharmesh Patel
 - <http://dwak.io/holo_hacker_news/> by Anjan Karanam and Vishnu Rajeevan
+- <https://play.google.com/store/apps/details?id=com.mathieuhendey.hackernews> by Mathieu Hendey
 
 ## Windows Phone
 
