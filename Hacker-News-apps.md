@@ -148,6 +148,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://brushedtype.co/apps/hack-later/> by Mert Dumenci
 - <https://itunes.apple.com/us/app/hacker-news-yc/id713733435> - Hacker News (YC) by Dharmesh Patel
 - <http://dimillian.github.io/SwiftHN/> by Thomas Ricouard
+- <http://www.lollicode.com/hn-cards/>
 
 ## Android
 
