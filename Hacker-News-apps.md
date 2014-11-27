@@ -172,6 +172,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 - <http://www.windowsphone.com/en-US/apps/a5275a3f-6611-48f6-bd62-7382eda4c028> by Miguel Rochefort
 - <http://www.windowsphone.com/en-us/store/app/hacker-news/57a88f24-7dce-47cb-b322-33a1a4178533> by Matt McCormick
+- <http://www.windowsphone.com/en-gb/store/app/hacky-news/5e5a14a9-d08b-45ee-a5c2-b44713868af7> by Livven
 
 ## BlackBerry
 
