@@ -66,6 +66,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hn.dinopost.com/>
 - <http://hnmobile.herokuapp.com/> by mheguevara
 - <http://hackerwebapp.com/> by Lim Chee Aun
+- <http://www.hackernews.im/> by Poly Miao (https://github.com/polyrabbit/hacker-news-digest)
 
 ## RSS/Atom Feeds
 
