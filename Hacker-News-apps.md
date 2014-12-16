@@ -46,6 +46,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://gohinder.com/>
 - <http://www.tiledhn.com/> by Prakhar Bhandari
 - <http://insin.github.io/react-hn/> by Jonny Buchanan
+- <http://hn-tldr.herokuapp.com/> by Matt Bachmann
 - ~~<http://hnterest.com/> by Bryan Goines~~ down?
 - ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
 - ~~<http://donohoe.io/projects/hn/> by Michael Donohoe~~ broken?
