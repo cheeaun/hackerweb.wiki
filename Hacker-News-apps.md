@@ -2,6 +2,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 
 ## Web
 
+- <http://hack.ernews.info/> by Antonis Karamitros
 - <http://hckrnews.com/> by Wayne Larsen
 - <http://hn.embed.ly/> by Bob Corsaro - broken due to rate limiting (https://github.com/embedly/kalimba)
 - <http://hacker-newspaper.gilesb.com/> by Giles Bowkett
