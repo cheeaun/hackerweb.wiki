@@ -127,6 +127,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.hackyapp.com/> by Elias Klughammer
 - <http://whimsyapps.com/hn/> by James Dumay
 - <http://hackerbarapp.com/> by Mark Rickert
+- <https://itunes.apple.com/us/app/mackernews-hacker-news-client/id946730699?mt=12> by Haris Amin
 
 ## Linux
 
