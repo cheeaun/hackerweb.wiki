@@ -121,6 +121,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://chrome.google.com/webstore/detail/hackemup/abjhkncpebiaepcpeopknaghepekbnpm?hl=en> HackemUp by Oliver Beattie
 - <https://chrome.google.com/webstore/detail/hacker-news/gdljjmpecaafiaedefdogicdipcnmace?utm_source=chrome-ntp-icon> by Dharmesh Patel
 - https://chrome.google.com/webstore/detail/hackercut/dmiimkldokblocpmleogaeohkbffnobo by Zinan Xing
+- http://hackbook.club/ by Cyrus Adkisson
 
 ## Mac OS
 
