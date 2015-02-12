@@ -178,6 +178,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://play.google.com/store/apps/details?id=com.mathieuhendey.hackernews> by Mathieu Hendey
 - <https://play.google.com/store/apps/details?id=com.fuzzingtheweb.hnreader> by Javi Manzano
 - <https://play.google.com/store/apps/details?id=au.com.timmutton.yarn> by Tim Mutton
+- <https://play.google.com/store/apps/details?id=io.github.hidroh.materialistic> by Ha Duy Trung
 
 ## Windows Phone
 
