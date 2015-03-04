@@ -50,6 +50,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://hn-tldr.herokuapp.com/> by [Matt Bachmann](https://github.com/Bachmann1234)
 - <http://reread.io/> by [sorpa'as plat](https://github.com/sorpaas)
 - <http://hnpaper.forge.partlab.io/> by [Régis Gaidot](https://github.com/rgaidot)
+- <http://chancancode.github.io/hn-reader> by [Godfrey Chan](https://github.com/chancancode)
 - ~~<http://hnterest.com/> by Bryan Goines~~ down?
 - ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
 - ~~<http://donohoe.io/projects/hn/> by Michael Donohoe~~ broken?
@@ -124,6 +125,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://chrome.google.com/webstore/detail/hackercut/dmiimkldokblocpmleogaeohkbffnobo> by [Zinan Xing](https://github.com/zinanxing)
 - <http://hackbook.club/> by Cyrus Adkisson
 - <https://www.jitbit.com/hacker-news-rank/> by Artiom Dashinsky
+- <https://chrome.google.com/webstore/detail/hn-reader/emgghjnnkkopedbjfajejpkidaiedhlf> by [Godfrey Chan](https://github.com/chancancode)
 
 ## Mac OS
 
