@@ -163,6 +163,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://dimillian.github.io/SwiftHN/> by [Thomas Ricouard](https://github.com/Dimillian)
 - <http://www.lollicode.com/hn-cards/>
 - <http://hnclient.weebly.com/> by [Marcin Kmiec](https://github.com/bonzoq)
+- <https://itunes.apple.com/us/app/hacker-news-by-reapp/id972297110> by [Nate Wienert](https://github.com/natew)
 
 ## Android
 
