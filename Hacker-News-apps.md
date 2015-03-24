@@ -29,15 +29,10 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://www.cahella.com/> by [Yodi aditya](https://github.com/yodiaditya)
 - <http://hnhiring.com/> by [Jordi Noguera](https://github.com/jordinl)
 - <http://hnhiring.me/> by [Micah Wylde](https://github.com/mwylde)
-- ~~<http://hackernewsers.com/> by [Charles Pick](https://github.com/phpnode)~~ 502
-- ~~<http://hackerfollow.com/> by [Eric Kerr](https://github.com/EricPKerr) and Ben Gilbert~~
 - <http://nizhu.github.io/hn-jobs/> by [nizhu](https://github.com/nizhu)
 - <http://www.fullhn.com/> by [Maurice Svay](https://github.com/mauricesvay)
-- ~~<https://hnjobs.org/> by [monological](https://github.com/monological)~~
 - <http://curatedhnhiring.com/> by Michael Chen
-- ~~<http://lab.varun.io/hn_all_time_top_links/> by Varun~~
 - <https://www.hnwatcher.com/>
-- <http://hnflood.com/>
 - <http://hn-filter.appspot.com/>
 - <http://apps.defsym.me/hntrendz> by [rationalrevolt](https://github.com/rationalrevolt)
 - <http://hn-polls.herokuapp.com/>
@@ -51,12 +46,17 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://reread.io/> by [sorpa'as plat](https://github.com/sorpaas)
 - <http://hnpaper.forge.partlab.io/> by [Régis Gaidot](https://github.com/rgaidot)
 - <http://chancancode.github.io/hn-reader> by [Godfrey Chan](https://github.com/chancancode)
-- ~~<http://hnterest.com/> by Bryan Goines~~ down?
-- ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
+- ~~<https://hnjobs.org/> by [monological](https://github.com/monological)~~
 - ~~<http://donohoe.io/projects/hn/> by Michael Donohoe~~ broken?
+- ~~<http://hackerfollow.com/> by [Eric Kerr](https://github.com/EricPKerr) and Ben Gilbert~~
+- ~~<http://hackernewsers.com/> by [Charles Pick](https://github.com/phpnode)~~ 502
+- ~~<http://hackerstream.com/> by Kartik Agaram~~ down?
 - ~~<http://hn4d.com/> by [EzGraphs](https://github.com/ezgraphs)~~
-- ~~<http://www.hneasy.com/>~~~
 - ~~<http://hnbests.com/> by [Sasan Rose](https://github.com/sasanrose)~~
+- ~~<http://hnflood.com/>~~
+- ~~<http://hnterest.com/> by Bryan Goines~~ down?
+- ~~<http://lab.varun.io/hn_all_time_top_links/> by Varun~~
+- ~~<http://www.hneasy.com/>~~~
 
 ## Mobile Web
 
