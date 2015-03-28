@@ -46,6 +46,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <http://reread.io/> by [sorpa'as plat](https://github.com/sorpaas)
 - <http://hnpaper.forge.partlab.io/> by [Régis Gaidot](https://github.com/rgaidot)
 - <http://chancancode.github.io/hn-reader> by [Godfrey Chan](https://github.com/chancancode)
+- [The Mood Tool](http://www.themoodtool.com/hn) by [Chris Villa](https://github.com/chrisvxd)
 - ~~<https://hnjobs.org/> by [monological](https://github.com/monological)~~
 - ~~<http://donohoe.io/projects/hn/> by Michael Donohoe~~ broken?
 - ~~<http://hackerfollow.com/> by [Eric Kerr](https://github.com/EricPKerr) and Ben Gilbert~~
