@@ -1,5 +1,7 @@
 This page lists all unofficial apps/tools to consume Hacker News. Contributions are welcomed!
 
+**ON-GOING TODO:** Change all plain links to linked app names.
+
 ## Web
 
 - <http://hack.ernews.info/> by [Antonis Karamitros](https://github.com/AntouanK)
@@ -183,6 +185,7 @@ This page lists all unofficial apps/tools to consume Hacker News. Contributions 
 - <https://play.google.com/store/apps/details?id=com.fuzzingtheweb.hnreader> by [Javi Manzano](https://github.com/jgasteiz)
 - <https://play.google.com/store/apps/details?id=au.com.timmutton.yarn> by [Tim Mutton](https://github.com/timmutton)
 - <https://play.google.com/store/apps/details?id=io.github.hidroh.materialistic> by [Ha Duy Trung](https://github.com/hidroh)
+- [Yahnac](https://play.google.com/store/apps/details?id=com.malmstein.yahnac) by [David González](https://github.com/malmstein)
 
 ## Windows Phone
 
